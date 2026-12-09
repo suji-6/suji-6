@@ -121,3 +121,4 @@ My goal is simple: write clean code, keep learning, and build practical software
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=suji-6&bg_color=0d1117&color=8b949e&line=3b82f6&point=93c5fd&area=true&hide_border=false&border_color=30363d" width="95%" alt="Contribution Activity Graph" />
 </p>
 "# suji-6" 
+"# suji-6" 
