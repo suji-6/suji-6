@@ -14,6 +14,10 @@
   Building clean mobile applications and practical technology solutions with thoughtful UI/UX.
 </p>
 
+<p align="center">
+  🌐 Portfolio: <a href="https://sujithavr.vercel.app/"><b>sujithavr.vercel.app</b></a>
+</p>
+
 ---
 
 <h3 align="center">🚀 About Me</h3>
@@ -45,6 +49,10 @@ My goal is simple: write clean code, keep learning, and build practical software
   &nbsp;&nbsp;
   <a href="mailto:sujivr2004@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" width="46" alt="Gmail" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://sujithavr.vercel.app/">
+    <img src="https://skillicons.dev/icons?i=vercel" width="46" alt="Portfolio Website" />
   </a>
 </p>
 
